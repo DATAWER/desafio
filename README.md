@@ -13,14 +13,15 @@ Para esse projeto é indispensável a utilização das tecnologias abaixo, vamos
 1. Tanstack - router
 2. Tanstack - query
 3. Tanstack - start
-4. Zod
-5. React-Hook-Forms
-6. React-Query
-7. Tailwindcss
-8. ShacdnUI
-9. Typescript
-10. Zustand
-11. axios
+4. Vite
+5. Zod
+6. React-Hook-Forms
+7. React-Query
+8. Tailwindcss
+9. ShacdnUI
+10. Typescript
+11. Zustand
+12. axios
 
 ### Conceitos
 
